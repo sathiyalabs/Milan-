@@ -2,6 +2,8 @@
 ### Student Technical Selection Task · Track B: Frontend Development
 #### Directorate of Student Affairs (DSA) | SRM Institute of Science and Technology, Kattankulathur
 
+[Open the live festival demo](https://milanweb.vercel.app/)
+
 ---
 
 ## 1. Project Overview & Scope
