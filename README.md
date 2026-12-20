@@ -1,4 +1,7 @@
 # Milan ’26 — SRMIST Cultural Festival Website
+
+[![CI](https://github.com/sathiyalabs/Milan-/actions/workflows/ci.yml/badge.svg)](https://github.com/sathiyalabs/Milan-/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 ### Student Technical Selection Task · Track B: Frontend Development
 #### Directorate of Student Affairs (DSA) | SRM Institute of Science and Technology, Kattankulathur
 
